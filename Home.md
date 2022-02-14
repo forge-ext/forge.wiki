@@ -8,7 +8,6 @@ I'm continuosly learning about GNOME development and extension ecosystem.
 
 ## Developing and Testing Forge
 
-* Currently maintaining gnome-3.x work on `main` for PRs and new features.
-* And merge-squashing `main` changes to `gnome-40` after testing on different distros, including X11 and Wayland. Then retesting again on gnome-40+ VMs.
-
-Still undecided if merge-squash would be the right approach but it works for now to keep the branches in synch.
+* Currently gnome-4x work on `main` branch.
+* Currently maintaining gnome-3.x work on `legacy` branch.
+* Clone this repo. Run `make dev`
